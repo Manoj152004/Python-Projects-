@@ -1,0 +1,1 @@
+pwd = input("What's the master password ? :")  
